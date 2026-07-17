@@ -1,18 +1,33 @@
-# React + Vite
+# 🍋 Little Lemon Restaurant App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+¡Bienvenido al repositorio de **Little Lemon**, una aplicación web moderna para un restaurante mediterráneo ficticio en Chicago! Este proyecto forma parte de mi portafolio de desarrollo frontend.
 
-Currently, two official plugins are available:
+🚀 **[Ver el sitio web en vivo aquí](https://little-lemon-vite.vercel.app/)**
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📋 Características principales
 
-## React Compiler
+*   **Reserva de mesas dinámica:** Un formulario interactivo que valida en tiempo real la disponibilidad de horarios, número de comensales y ocasiones especiales.
+*   **Diseño Responsive:** Optimizado para una experiencia fluida tanto en dispositivos móviles como en tablets y ordenadores de escritorio.
+*   **Sección de Testimonios y Menú:** Carrusel y tarjetas que muestran las especialidades del chef y las reseñas de los clientes.
+*   **Optimización de Rendimiento:** Construido sobre Vite para garantizar tiempos de carga ultra rápidos.
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## 🛠️ Tecnologías utilizadas
 
-## Expanding the Oxlint configuration
+*   **React** (Componentes funcionales, Hooks como `useState` y `useEffect`)
+*   **Vite** (Entorno de desarrollo rápido y empaquetador)
+*   **React Router Dom** (Para la navegación entre páginas sin recargar)
+*   **Oxlint** (Para el análisis estático de código y buenas prácticas)
+*   **CSS3** (Diseño personalizado, Flexbox, CSS Grid y Media Queries)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+---
+
+## ⚙️ Instalación y ejecución local
+
+Si deseas clonar este proyecto y ejecutarlo en tu máquina local, sigue estos pasos:
+
+1. **Clona el repositorio:**
+   ```bash
+   git clone [https://github.com/PaulaKDev/little-lemon-vite.git](https://github.com/PaulaKDev/little-lemon-vite.git)
